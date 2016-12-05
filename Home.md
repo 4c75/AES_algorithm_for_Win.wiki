@@ -1,4 +1,5 @@
 Tests:
+
 		cout <<"text fragment: "<< text_fragment<<endl;
 		ShiftRows(text_fragment);
 		SubBtyes(text_fragment,16);
