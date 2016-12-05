@@ -14,19 +14,27 @@ Tests:
 Results:
 
 text fragment: Loti sarezgitais
+
 after cryption: �����w����~�̹�
+
 after decryption: Loti sarezgitais
 
 text fragment:  un sifretais te
+
 after cryption: �����w����~��{�
+
 after decryption:  un sifretais te
 
 text fragment: ksts, kurs var b
+
 after cryption: ���K�I�I��
 st���
+
 after decryption: ksts, kurs var b
 
 text fragment: ut jebkada garum
+
 after cryption: ��1��I�uֆ�pt�
 �
+
 after decryption: ut jebkada garum
